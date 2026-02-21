@@ -117,3 +117,32 @@ Your contributions are most welcome!
 <p align="center">
   <i>If you find this resource helpful, please give it a star ⭐️ and share it with others!</i>
 </p>
+
+---
+
+## Employer Management Portal (Spring Boot + React + AWS)
+
+A simple single-page app was added in this repo:
+- `backend/`: Spring Boot REST API for employer CRUD.
+- `frontend/`: React SPA for managing employers.
+- `aws/deploy.md`: quick notes to deploy frontend/backend on AWS.
+
+### Run locally (without Docker)
+1. Backend:
+   ```bash
+   cd backend
+   mvn spring-boot:run
+   ```
+2. Frontend (new terminal):
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+
+### Run locally (Docker)
+```bash
+docker compose up --build
+```
+- Frontend: `http://localhost:5173`
+- Backend: `http://localhost:8080/api/employers`
